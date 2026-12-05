@@ -61,7 +61,7 @@ fi
 download_recovery(){
     if [[ "${RECOVERY_LINK}" =~ ^https?:// ]]; then
         log "[INFO] Downloading" "${RECOVERY_LINK}\n"
-        curl -L "${RECOVERY_LINK}" -o "${WDIR}/recovery/$(basename "${RECOVERY_LINK}")"
+        curl -L "${RECOVERY_LINK}" -o "${WDIR}/recovery/recovery.img"
     elif [ -f "${RECOVERY_LINK}" ]; then
         cp "${RECOVERY_LINK}" "${WDIR}/recovery/"
     else
